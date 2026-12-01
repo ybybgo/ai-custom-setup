@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude Code 첫 세팅 가이드 - youbean.ko</title>
+<link rel="canonical" href="https://ybybgo.github.io/ai-custom-setup/guide/">
+<meta name="description" content="인스타·블로그 콘텐츠용 Claude Code 첫 세팅 가이드. 육아 인플루언서 팀에 알려드린 순서 그대로, 복사해서 쓰는 요청 문장까지 12쪽에 담았어요.">
+<meta property="og:title" content="Claude Code 첫 세팅 가이드 (인스타·블로그용)">
+<meta property="og:description" content="육아 인플루언서 팀에 알려드린 순서 그대로. 12쪽, 복사해서 쓰는 요청 문장 포함.">
+<meta property="og:url" content="https://ybybgo.github.io/ai-custom-setup/guide/">
+<meta property="og:image" content="https://ybybgo.github.io/ai-custom-setup/guide/og.jpg">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--ink:#0E0E10;--paper:#FFFFFF;--yellow:#FFE600;--line:3px solid var(--ink)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;background:var(--paper);color:var(--ink);line-height:1.55;word-break:keep-all}
+a{color:inherit}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:var(--line);font-weight:900}
+.top a{font-size:14px;font-weight:800;border:2px solid var(--ink);padding:4px 10px;text-decoration:none}
+section{padding:40px 0;border-bottom:var(--line)}
+.eyebrow{display:inline-block;font-weight:800;font-size:13px;background:var(--ink);color:var(--yellow);padding:5px 10px;margin-bottom:14px}
+h1{font-size:clamp(30px,7vw,56px);font-weight:900;line-height:1.12;letter-spacing:-.03em}
+h1 mark{background:var(--yellow);padding:0 .1em}
+h2{font-size:clamp(22px,4.5vw,32px);font-weight:900;line-height:1.2;margin-bottom:18px}
+.lead{font-size:17px;margin:16px 0 24px}
+.btn{display:block;text-align:center;font-weight:900;font-size:18px;text-decoration:none;background:var(--yellow);border:var(--line);padding:16px 20px;box-shadow:5px 5px 0 var(--ink);color:var(--ink)}
+.btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
+.btn.dark{background:var(--ink);color:var(--yellow)}
+.meta{font-size:14px;margin-top:12px;opacity:.7}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 14px;margin:0 -16px}
+.gal figure{flex:0 0 88%;scroll-snap-align:center;border:var(--line);background:#fff}
+.gal img{display:block;width:100%;height:auto}
+.gal figcaption{font-size:13px;font-weight:800;padding:6px 10px;border-top:2px solid var(--ink)}
+.hint{font-size:13px;opacity:.7;margin-top:4px}
+ol.toc{list-style:none;counter-reset:t;display:grid;gap:8px}
+ol.toc li{counter-increment:t;display:flex;gap:12px;align-items:center;border:2px solid var(--ink);padding:10px 12px;font-weight:700}
+ol.toc li::before{content:counter(t,decimal-leading-zero);font-weight:900;background:var(--ink);color:var(--yellow);padding:2px 7px;font-size:14px}
+.who{display:grid;gap:10px}
+.who p{border-left:6px solid var(--yellow);padding:4px 12px;font-size:16px}
+footer{padding:28px 16px;font-size:14px;text-align:center}
+@media(min-width:760px){.gal figure{flex-basis:70%}}
+</style>
+</head>
+<body>
+<div class="top"><span>youbean.ko</span><a href="https://ybybgo.github.io/ai-custom-setup/">AI 점검 소개</a></div>
+
+<section><div class="wrap">
+<span class="eyebrow">무료 나눔 · PDF 12쪽</span>
+<h1>인스타·블로그 콘텐츠용<br><mark>Claude Code</mark><br>첫 세팅 가이드</h1>
+<p class="lead">육아 인플루언서 팀에 출강 가서 알려드린 순서 그대로 정리했어요. 단계마다 <b>그대로 복사해서 붙여 넣는 요청 문장</b>이 들어 있어요.</p>
+<a class="btn" href="#preview">먼저 넘겨보기 👀</a>
+</div></section>
+
+<section id="preview"><div class="wrap">
+<h2>이렇게 생겼어요</h2>
+<div class="gal">
+<figure><img src="p/01.jpg" alt="표지" loading="lazy" width="1280" height="720"><figcaption>01 표지</figcaption></figure>
+<figure><img src="p/02.jpg" alt="챗봇이랑 뭐가 달라요" loading="lazy" width="1280" height="720"><figcaption>02 챗봇이랑 뭐가 달라요?</figcaption></figure>
+<figure><img src="p/03.jpg" alt="준비물" loading="lazy" width="1280" height="720"><figcaption>03 준비물</figcaption></figure>
+<figure><img src="p/04.jpg" alt="규칙 문서" loading="lazy" width="1280" height="720"><figcaption>04 규칙 문서 한 장</figcaption></figure>
+<figure><img src="p/06.jpg" alt="캡컷 초안" loading="lazy" width="1280" height="720"><figcaption>06 촬영본만 주면 캡컷 초안까지</figcaption></figure>
+<figure><img src="p/07.jpg" alt="블로그" loading="lazy" width="1280" height="720"><figcaption>07 릴스 하나로 블로그 글까지</figcaption></figure>
+</div>
+<p class="hint">← 옆으로 넘겨보세요 · 나머지 6쪽은 PDF에</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>12쪽에 담은 것</h2>
+<ol class="toc">
+<li>표지</li>
+<li>챗봇이랑 뭐가 달라요?</li>
+<li>준비물</li>
+<li>작업 폴더에 규칙 문서 한 장</li>
+<li>도구 설치는 시키면 돼요</li>
+<li>촬영본만 주면 캡컷 초안까지</li>
+<li>릴스 하나로 블로그 글까지</li>
+<li>Meta AI랑 토론시키기</li>
+<li>AI가 하지 않는 일</li>
+<li>제가 걸려 넘어진 곳</li>
+<li>첫날 체크리스트</li>
+<li>다음 단계</li>
+</ol>
+</div></section>
+
+<section><div class="wrap">
+<h2>이런 분께 맞아요</h2>
+<div class="who">
+<p>릴스 편집·블로그 글이 매번 밀리는 분</p>
+<p>챗GPT는 써봤는데 "일을 대신 해주는 AI"는 처음인 분</p>
+<p>노트북이 있고, 처음 세팅을 직접 해볼 수 있는 분</p>
+</div>
+</div></section>
+
+<section id="get"><div class="wrap">
+<h2>가이드 받기</h2>
+<a class="btn dark" href="../claude-code-guide.pdf" download="Claude_Code_첫세팅_가이드.pdf">PDF 받기 (12쪽)</a>
+<p class="meta">노트북에서 열어 보시는 걸 추천해요. 요청 문장을 바로 복사할 수 있어요.</p>
+</div></section>
+
+<footer>궁금한 건 인스타 <a href="https://www.instagram.com/youbean.ko/">@youbean.ko</a> DM으로 물어봐 주세요.</footer>
+</body>
+</html>
